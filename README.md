@@ -48,6 +48,14 @@ Realesate/
 │   ├── model-selection.ipynb
 │   └── model-selection_r.ipynb
 │
+├── Web Application
+│   ├── app.py                          # Main Streamlit web application
+│   ├── train_model.py                  # ML model training script
+│   ├── real_estate_price_model.pkl     # Trained ML model
+│   ├── feature_info.pkl                # Feature information
+│   ├── requirements.txt                # Web app dependencies
+│   └── WEB_APP_README.md              # Web app documentation
+│
 └── README.md
 ```
 
@@ -78,6 +86,34 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 ```bash
 jupyter notebook
 ```
+
+## 🌐 Web Application
+
+A professional web application has been built to interact with the ML model and explore the data.
+
+### Running the Web App
+
+1. Install web app dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Start the application:
+
+```bash
+streamlit run app.py
+```
+
+3. Open your browser to `http://localhost:8501`
+
+### Web App Features
+
+- **Price Prediction**: Interactive tool to estimate property prices
+- **Analytics Dashboard**: Market insights with interactive charts
+- **Property Search**: Advanced filtering and property browsing
+
+For detailed web app documentation, see [WEB_APP_README.md](WEB_APP_README.md)
 
 ## 📈 Workflow
 
@@ -135,6 +171,8 @@ jupyter notebook
 | `feature-selection.ipynb` | Select important features |
 | `baseline model.ipynb` | Build baseline model |
 | `model-selection.ipynb` | Compare different models |
+| `app.py` | Main Streamlit web application |
+| `train_model.py` | ML model training script for web app |
 
 ## 🤝 Contributing
 
@@ -147,3 +185,5 @@ This project is for educational purposes.
 ## 👤 Author
 
 Created as a learning project for real estate data analysis and machine learning.
+
+NOTE : I am still working;
